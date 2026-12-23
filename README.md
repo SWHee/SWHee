@@ -109,9 +109,9 @@ AI 트렌드와 뉴스를 꾸준히 따라가며, 오픈소스를 직접 써 보
 
 ### [LangFeather](https://github.com/SWHee/langfeather)
 
-`부트캠프 공동 개발 (2명)`
+`공동 개발 (2명)`
 
-LangSmith는 사용량 한도가, Langfuse는 자체 호스팅이 부담스러워 시작된 프로젝트입니다. 개인 PC에서 LangGraph 실행을 가볍게 추적하고 평가합니다.
+LangSmith의 사용량 한도와 Langfuse의 자체 호스팅 부담을 덜기 위해 시작된 도구로, 개인 PC에서 LangGraph 실행을 가볍게 추적하고 평가합니다. 개발 도중 합류해 함께 만들었습니다.
 
 - Trace 화면 개선, 여러 실험의 평가 지표를 나란히 비교하는 대시보드 구현
 
