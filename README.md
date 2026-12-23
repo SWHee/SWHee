@@ -2,14 +2,8 @@
 
 # Geonhee Jo
 
-**Python Backend · LLM/RAG · Evaluation**
-
-모델 호출에서 멈추지 않고, 검색 근거와 평가까지 이어지는 AI 서비스를 만들고 있습니다.
-
-<br>
-
-**카카오테크 부트캠프 4기 · AI 실무 개발 과정**  
-<sub>2026.05 – 2026.11</sub>
+AI 트렌드와 뉴스를 꾸준히 따라가며, 오픈소스를 직접 써 보고 경험을 쌓습니다.<br>
+그 경험을 바탕으로 협업에서 에이전트로 개선할 수 있는 부분을 고민하고, 실제로 적용하며 체화합니다.
 
 </div>
 
@@ -97,43 +91,33 @@
 
 ## Projects
 
+### [머문음](https://github.com/100-hours-a-week/KTB4-18th-AI)
+
+`카카오테크 부트캠프 파이널 팀 프로젝트 (6명), AI 파트`
+
+음악과 장소로 순간을 기록하는 다이어리 서비스입니다. 텍스트, 음성, 사진에 어울리는 음악을 AI가 추천합니다.
+
+- 풍경 사진 기반 음악 추천을 제안하고 구현, 추천 챗봇의 요청당 평균 비용 약 33.8% 절감
+
 ### [Finbom](https://github.com/SWHee/finbom-agent)
 
-`Current Project`
+`개인 프로젝트`
 
-한국 금융 법령과 금융감독원 공시를 조회해, 답변과 근거를 함께 보여주는 한국어 금융 상담 에이전트입니다.
+금융소비자보호, 예금자보호 법령과 금융상품 공시를 근거로 답하는 멀티턴 금융 상담 에이전트입니다.
 
-- LangGraph 기반으로 질문 분석, 추가 조건 확인, 상담 범위 판별과 도구 호출 흐름 구성
-- 의미 검색과 BM25를 결합한 하이브리드 검색으로 관련 법령 조문 탐색
-- 금융감독원 Finlife API를 연동해 정기예금·적금 상품 조건 비교
-- FastAPI SSE 스트리밍과 Next.js 기반의 반응형 상담·근거 확인 UI 구현
-- LangSmith Dataset과 자동 평가 흐름을 이용해 검색 및 답변 품질 검증
+- 의미 검색에 BM25를 결합해 법령 검색 개선, 응답 속도보다 답변의 근거 충실도를 우선해 프롬프트 선택
 
-### [ALF Knowledge Quality Gate](https://github.com/SWHee/channeltalk-codex-plugin)
+### [LangFeather](https://github.com/SWHee/langfeather)
 
-`AX 인재전쟁 해커톤 본선 진출`
+`부트캠프 공동 개발 (2명)`
 
-채널톡 AI 에이전트 ALF에 등록할 지식 문서를 배포 전에 감사하는 Codex 플러그인입니다.
+LangSmith는 사용량 한도가, Langfuse는 자체 호스팅이 부담스러워 시작된 프로젝트입니다. 개인 PC에서 LangGraph 실행을 가볍게 추적하고 평가합니다.
 
-- 문서 간 충돌, 조건 누락, 모호한 표현, 만료 가능성, 민감정보를 심각도별로 분류
-- 모든 지적 사항을 원문 인용과 연결하고 감사 리포트, 최소 수정안, ALF 회귀 테스트를 생성
-- 결정적 Python 스크립트로 결과 스키마와 인용 근거를 검증하고, 중대한 문제가 남으면 배포 단계 차단
+- Trace 화면 개선, 여러 실험의 평가 지표를 나란히 비교하는 대시보드 구현
 
-### [AIdeaChat](https://github.com/SWHee/AIdeaChat)
+## Education & Certifications
 
-`2024 Capstone Design · Archive`
-
-실시간 채팅과 일정 관리에 문서 요약, OCR, STT 기능을 결합한 협업 플랫폼입니다.
-
-- Django Channels와 Redis를 이용한 그룹·1:1 WebSocket 채팅 구현
-- 이미지와 PDF를 지원하는 OCR 전처리 및 파일 처리 기능 구현
-- SpeechRecognition의 Google Web Speech API 연동을 이용한 한국어 STT 기능 구현
-- Django 웹 화면과 React Native 프로토타입의 UI 디자인 및 세부 요소 개선
-- Django 웹 애플리케이션과 React Native 모바일 프로토타입 구성
-
-
-## Credentials
-
-- **정보처리기사** — 2024.09
-- **SQLD** — 2026.03
-- **ADsP** — 2026.03
+- **카카오테크 부트캠프 4기** AI 실무 개발 과정 수료 (2026.05 ~ 2026.11)
+- **정보처리기사** (2024.09)
+- **SQLD** (2026.03)
+- **ADsP** (2026.03)
